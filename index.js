@@ -69,7 +69,6 @@ app.post("/chat", auth, async (req, res) => {
 });
 
 /* START */
-const PORT = process.env.PORT || 3000;
-app.listen(PORT, "0.0.0.0", () => {
-  console.log(`LIFEMIND LIVE on port ${PORT}`);
+app.listen(3000, () => {
+  console.log("LIFEMIND LIVE");
 });
